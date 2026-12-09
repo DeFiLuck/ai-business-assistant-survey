@@ -1,0 +1,6 @@
+{
+  "name": "AI Business Assistant – Business Owner Survey",
+  "description": "Research survey collecting feedback from business owners on customer communication challenges and AI Business Assistant features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
